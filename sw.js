@@ -1,6 +1,6 @@
-// OpoPlan: guarda la app en el móvil para que funcione sin internet.
-// Al cambiar algo de la app, sube el número de versión para que los móviles descarguen la nueva.
-const CACHE = 'opoplan-v7';
+// OpoPlan: guarda la app en el m??vil para que funcione sin internet.
+// Al cambiar algo de la app, sube el n??mero de versi??n para que los m??viles descarguen la nueva.
+const CACHE = 'opoplan-v8';
 const ARCHIVOS = ['/', '/index.html', '/temarios.js', '/manifest.webmanifest', '/icon-192.png', '/icon-512.png', '/icon-maskable.png', '/apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
@@ -13,7 +13,7 @@ self.addEventListener('activate', e => {
     .then(() => self.clients.claim()));
 });
 
-// Primero internet (última versión); si no hay conexión, la copia guardada.
+// Primero internet (??ltima versi??n); si no hay conexi??n, la copia guardada.
 self.addEventListener('fetch', e => {
   if (e.request.method !== 'GET') return;
   e.respondWith(
