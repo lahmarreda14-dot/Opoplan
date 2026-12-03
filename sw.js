@@ -1,6 +1,6 @@
 // OpoPlan: guarda la app en el móvil para que funcione sin internet.
 // Al cambiar algo de la app, sube el número de versión para que los móviles descarguen la nueva.
-const CACHE = 'opoplan-v6';
+const CACHE = 'opoplan-v7';
 const ARCHIVOS = ['/', '/index.html', '/temarios.js', '/manifest.webmanifest', '/icon-192.png', '/icon-512.png', '/icon-maskable.png', '/apple-touch-icon.png'];
 
 self.addEventListener('install', e => {

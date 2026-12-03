@@ -1114,5 +1114,112 @@ window.TEMARIOS = [
     "b": "Sistemas y comunicaciones"
    }
   ]
+ },
+ {
+  "id": "gc",
+  "nombre": "Guardia Civil (Cabos y Guardias)",
+  "fuente": "Escala de Cabos y Guardias · temario oficial de la Guardia Civil (Resolución DGGC 03/10/2022), vigente en la convocatoria BOE-A-2026-9982",
+  "temas": [
+   {
+    "t": "Derechos humanos",
+    "b": "Temario oficial"
+   },
+   {
+    "t": "Igualdad efectiva de mujeres y hombres",
+    "b": "Temario oficial"
+   },
+   {
+    "t": "Prevención de riesgos laborales",
+    "b": "Temario oficial"
+   },
+   {
+    "t": "Derecho constitucional",
+    "b": "Temario oficial"
+   },
+   {
+    "t": "Derecho de la Unión Europea",
+    "b": "Temario oficial"
+   },
+   {
+    "t": "Instituciones internacionales",
+    "b": "Temario oficial"
+   },
+   {
+    "t": "Derecho civil",
+    "b": "Temario oficial"
+   },
+   {
+    "t": "Derecho penal",
+    "b": "Temario oficial"
+   },
+   {
+    "t": "Derecho procesal penal",
+    "b": "Temario oficial"
+   },
+   {
+    "t": "Derecho administrativo",
+    "b": "Temario oficial"
+   },
+   {
+    "t": "Protección de datos",
+    "b": "Temario oficial"
+   },
+   {
+    "t": "Extranjería. Inmigración",
+    "b": "Temario oficial"
+   },
+   {
+    "t": "Seguridad pública y seguridad privada",
+    "b": "Temario oficial"
+   },
+   {
+    "t": "Ministerio del Interior. Ministerio de Defensa",
+    "b": "Temario oficial"
+   },
+   {
+    "t": "Fuerzas y cuerpos de seguridad. Guardia Civil",
+    "b": "Temario oficial"
+   },
+   {
+    "t": "Materias socio-culturales. Protección civil. Desarrollo sostenible. Eficiencia",
+    "b": "Temario oficial"
+   },
+   {
+    "t": "Materias técnico-científicas. Tecnologías de la información y la comunicación",
+    "b": "Temario oficial"
+   },
+   {
+    "t": "Topografía",
+    "b": "Temario oficial"
+   },
+   {
+    "t": "Deontología profesional",
+    "b": "Temario oficial"
+   },
+   {
+    "t": "Responsabilidad penal de los menores",
+    "b": "Temario oficial"
+   },
+   {
+    "t": "Protección integral contra la violencia de género",
+    "b": "Temario oficial"
+   },
+   {
+    "t": "Armas y explosivos",
+    "b": "Temario oficial"
+   },
+   {
+    "t": "Derecho fiscal",
+    "b": "Temario oficial"
+   },
+   {
+    "t": "Inglés",
+    "b": "Temario oficial"
+   },
+   {
+    "t": "Lengua española",
+    "b": "Temario oficial"
+   }
+  ]
  }
 ];
