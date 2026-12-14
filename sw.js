@@ -1,6 +1,6 @@
 // OpoPlan: guarda la app en el m??vil para que funcione sin internet.
 // Al cambiar algo de la app, sube el n??mero de versi??n para que los m??viles descarguen la nueva.
-const CACHE = 'opoplan-v8';
+const CACHE = 'opoplan-v10';
 const ARCHIVOS = ['/', '/index.html', '/temarios.js', '/manifest.webmanifest', '/icon-192.png', '/icon-512.png', '/icon-maskable.png', '/apple-touch-icon.png'];
 
 self.addEventListener('install', e => {

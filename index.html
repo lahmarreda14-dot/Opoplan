@@ -82,7 +82,7 @@
   .anillo circle { fill:none; stroke-width:9; }
   .anillo .fondo { stroke:var(--panel2); }
   .anillo .val { stroke:var(--acc); stroke-linecap:round; transition:stroke-dashoffset .8s cubic-bezier(.2,.8,.2,1); }
-  .anillo b { position:absolute; inset:0; display:grid; place-items:center; font-size:1.35rem; font-weight:600; }
+  .anillo b { position:absolute; inset:0; display:flex; align-items:center; justify-content:center; font-size:1.35rem; font-weight:600; }
   .anillo b small { font-size:.6em; color:var(--muted); font-weight:500; }
   .mini3 { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin-top:18px; }
   .mini3 div { background:var(--panel2); border:1px solid var(--line); border-radius:12px; padding:10px; }
@@ -193,6 +193,14 @@
   .cerrar { float:right; border:0; background:var(--panel2); color:var(--muted); width:32px; height:32px; border-radius:9px; display:grid; place-items:center; cursor:pointer; }
   .lbl { display:block; font-size:.72rem; color:var(--dim); margin:14px 0 6px; font-weight:500; }
   .planes { display:grid; gap:10px; margin:16px 0; }
+  .planes > .plan:first-child { order:3; }
+  .aviso-pro { display:grid; gap:10px; margin-bottom:16px; border-color:var(--acc); }
+  .aviso-pro .tit { margin:0; }
+  .aviso-pro p { margin:0; font-size:.9rem; color:var(--muted); }
+  .chips { display:flex; flex-wrap:wrap; gap:8px; }
+  .chips button { font:inherit; font-size:.82rem; color:var(--text); background:transparent; border:1px solid var(--acc); border-radius:999px; padding:7px 12px; cursor:pointer; }
+  .planes-prev { font-size:.84rem; margin-top:10px; }
+  .planes-prev ol { margin:6px 0; padding-left:20px; }
   .plan { border:1px solid var(--line2); border-radius:16px; padding:16px; background:var(--panel2); }
   .plan.pro { border-color:rgba(142,162,255,.5); background:linear-gradient(160deg,#171c36,var(--panel2) 60%); }
   .plan.plus { border-color:rgba(233,196,106,.45); background:linear-gradient(160deg,#1f1b10,var(--panel2) 60%); }
@@ -278,6 +286,14 @@
       <div><span class="label">Hoy toca</span><h2 id="hoyTit">—</h2><p id="hoyInfo"></p></div>
       <button class="btn full" id="btnEstudiar" type="button"><svg class="ic" style="fill:currentColor;stroke:none"><use href="#i-play"/></svg>Empezar a estudiar</button>
     </div>
+  </section>
+
+  <section class="panel aviso-pro" id="avisoPro">
+    <div class="tit"><h3><svg class="ic"><use href="#i-libro"/></svg>Tu temario oficial, ya escrito</h3><span class="tag pro">PRO</span></div>
+    <p>Toca tu oposición y mira los temas. Sin teclear nada.</p>
+    <div class="chips" id="chipsOpo"></div>
+    <button class="btn full" type="button" data-planes>Activar Pro · 4,99 € pago único</button>
+    <div class="nota">Recibes tu código al pagar.<span id="lanzAviso"> Precio de lanzamiento hasta el 31 de diciembre (luego 7,99 €).</span></div>
   </section>
 
   <div class="grid">
@@ -392,6 +408,7 @@
     <button class="cerrar" type="button" data-cerrar aria-label="Cerrar"><svg class="ic"><use href="#i-x"/></svg></button>
     <h3>Planes de OpoPlan</h3>
     <div class="muted" style="font-size:.86rem" id="planesMotivo">Pago único. Sin suscripciones. Para siempre.</div>
+    <div class="planes-prev" id="planesPrev"></div>
     <div class="planes">
       <div class="plan">
         <div class="top"><h4>Básico</h4><div class="precio">Gratis</div></div>
@@ -399,13 +416,13 @@
         <div class="actual" data-actual="basico">Tu plan actual</div>
       </div>
       <div class="plan pro">
-        <div class="top"><h4><svg class="ic" style="color:var(--acc)"><use href="#i-zap"/></svg>Pro</h4><div class="precio">4,99 € <small>pago único</small><span class="lanz">Lanzamiento hasta el 31 dic. · luego 7,99 €</span></div></div>
+        <div class="top"><h4><svg class="ic" style="color:var(--acc)"><use href="#i-zap"/></svg>Pro</h4><div class="precio">4,99 € <small>pago único</small><span class="lanz">Lanzamiento hasta el 31 dic. · <span style="white-space:nowrap">luego 7,99 €</span></span></div></div>
         <ul><li><svg class="ic"><use href="#i-check"/></svg>Todo lo del Básico</li><li><svg class="ic"><use href="#i-check"/></svg>Temarios oficiales: Policía Nacional, Guardia Civil, Auxiliar, Administrativo, Gestión e Informática del Estado · añadimos más cada semana</li><li><svg class="ic"><use href="#i-check"/></svg>Temas ilimitados</li><li><svg class="ic"><use href="#i-check"/></svg>Repasos espaciados automáticos</li><li><svg class="ic"><use href="#i-check"/></svg>Estadísticas de 12 semanas</li><li><svg class="ic"><use href="#i-check"/></svg>Exportar a Excel</li></ul>
         <a class="btn full" id="comprarPro" href="#" target="_blank" rel="noopener">Conseguir Pro</a>
         <div class="actual" data-actual="pro" style="display:none">Tu plan actual</div>
       </div>
       <div class="plan plus">
-        <div class="top"><h4><svg class="ic" style="color:var(--gold)"><use href="#i-crown"/></svg>Plus</h4><div class="precio">9,99 € <small>pago único</small><span class="lanz">Lanzamiento hasta el 31 dic. · luego 14,99 €</span></div></div>
+        <div class="top"><h4><svg class="ic" style="color:var(--gold)"><use href="#i-crown"/></svg>Plus</h4><div class="precio">9,99 € <small>pago único</small><span class="lanz">Lanzamiento hasta el 31 dic. · <span style="white-space:nowrap">luego 14,99 €</span></span></div></div>
         <ul><li><svg class="ic"><use href="#i-check"/></svg>Todo lo de Pro</li><li><svg class="ic"><use href="#i-check"/></svg>Plan semanal automático hasta el examen</li><li><svg class="ic"><use href="#i-check"/></svg>Historial y gráfico de simulacros</li><li><svg class="ic"><use href="#i-check"/></svg>Tiempos de estudio y descanso a tu medida</li></ul>
         <a class="btn full" id="comprarPlus" href="#" target="_blank" rel="noopener">Conseguir Plus</a>
         <div class="actual" data-actual="plus" style="display:none">Tu plan actual</div>
@@ -505,6 +522,7 @@ const quitar = card => { const c = card.querySelector(':scope > .candado'); if (
 function pintarPlan() {
   const b = $('planBadge'); b.innerHTML = plan === 'plus' ? ic('crown') + 'Plus' : plan === 'pro' ? ic('zap') + 'Pro' : 'Básico · Mejorar'; b.className = 'chip-plan ' + plan;
   $('upsell').style.display = esPro() ? 'none' : '';
+  $('avisoPro').style.display = esPro() ? 'none' : '';
   esPro() ? quitar($('cRepasos')) : candado($('cRepasos'), 'Repasos espaciados', 'Pro', 'Te decimos qué repasar cada día para no olvidar lo estudiado.');
   esPlus() ? quitar($('cPlan')) : candado($('cPlan'), 'Plan semanal automático', 'Plus', 'Qué temas estudiar cada día hasta tu examen.');
   $('filaDur').style.display = esPlus() ? '' : 'none';
@@ -669,11 +687,18 @@ $('afiliados').innerHTML = AFILIADOS.map(([t, q]) => `<a href="https://www.amazo
 $('afiliados').querySelectorAll('a').forEach(a => a.onclick = () => registrarVisita('opo-clic-afiliado', true));
 
 // ===================== Planes =====================
-function abrirPlanes(motivo) {
+function abrirPlanes(motivo, temario) {
+  $('planesPrev').innerHTML = temario ? `<b>Así empieza tu temario:</b><ol>${temario.temas.slice(0, 3).map(t => `<li>${esc(t.t)}</li>`).join('')}</ol>Y ${temario.temas.length - 3} temas más, con fuente en el BOE.` : '';
   $('planesMotivo').textContent = motivo ? `«${motivo}» forma parte de los planes de pago. Pago único, para siempre.` : 'Pago único. Sin suscripciones. Para siempre.';
   $('comprarPro').href = KOFI.pro; $('comprarPlus').href = KOFI.plus;
   document.querySelectorAll('.modal.ver').forEach(m => m.classList.remove('ver')); $('planes').classList.add('ver'); registrarVisita('opo-ver-planes', true);
 }
+TEMARIOS.forEach(o => {
+  const b = document.createElement('button'); b.type = 'button'; b.textContent = o.nombre;
+  b.onclick = () => { registrarVisita('opo-aviso-' + o.id, true); abrirPlanes(`${o.nombre} (${o.temas.length} temas)`, o); };
+  $('chipsOpo').append(b);
+});
+if (hoyStr() > '2026-12-31') $('lanzAviso').remove();
 $('comprarPro').onclick = () => registrarVisita('opo-clic-pro', true);
 $('comprarPlus').onclick = () => registrarVisita('opo-clic-plus', true);
 async function huella(t) { const b = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(t)); return [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join(''); }
