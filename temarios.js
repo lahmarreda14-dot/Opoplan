@@ -2642,5 +2642,340 @@ window.TEMARIOS = [
    "b": "Temario específico Seguridad Social"
   }
  ]
-}
+},
+ {
+  "id": "gess",
+  "nombre": "Gestión de la Seguridad Social",
+  "fuente": "Cuerpo de Gestión de la Administración de la Seguridad Social · BOE de 25/12/2026 (BOE-A-2026-27159), Anexo I",
+  "temas": [
+   {
+    "t": "El concepto de Derecho",
+    "b": "Derecho Civil"
+   },
+   {
+    "t": "Concepto y clases de personas",
+    "b": "Derecho Civil"
+   },
+   {
+    "t": "Los derechos reales: concepto y clases",
+    "b": "Derecho Civil"
+   },
+   {
+    "t": "La obligación: concepto y clases",
+    "b": "Derecho Civil"
+   },
+   {
+    "t": "El contrato: concepto y clases",
+    "b": "Derecho Civil"
+   },
+   {
+    "t": "La empresa mercantil",
+    "b": "Derecho Mercantil"
+   },
+   {
+    "t": "La sociedad anónima: concepto y caracteres",
+    "b": "Derecho Mercantil"
+   },
+   {
+    "t": "Los títulos valores",
+    "b": "Derecho Mercantil"
+   },
+   {
+    "t": "Las obligaciones mercantiles: características generales",
+    "b": "Derecho Mercantil"
+   },
+   {
+    "t": "El concurso: procedimiento, declaración y efectos",
+    "b": "Derecho Mercantil"
+   },
+   {
+    "t": "La Unión Europea",
+    "b": "Derecho Comunitario y Constitucional"
+   },
+   {
+    "t": "La Constitución española de 1978: características",
+    "b": "Derecho Comunitario y Constitucional"
+   },
+   {
+    "t": "El poder judicial",
+    "b": "Derecho Comunitario y Constitucional"
+   },
+   {
+    "t": "La organización territorial del Estado en la Constitución",
+    "b": "Derecho Comunitario y Constitucional"
+   },
+   {
+    "t": "Las fuentes del Derecho administrativo",
+    "b": "Derecho Administrativo"
+   },
+   {
+    "t": "Concepto de Administración Pública",
+    "b": "Derecho Administrativo"
+   },
+   {
+    "t": "Los convenios",
+    "b": "Derecho Administrativo"
+   },
+   {
+    "t": "Las potestades administrativas: concepto y clases",
+    "b": "Derecho Administrativo"
+   },
+   {
+    "t": "El silencio administrativo",
+    "b": "Derecho Administrativo"
+   },
+   {
+    "t": "El procedimiento administrativo: iniciación, ordenación, instrucción y terminación",
+    "b": "Derecho Administrativo"
+   },
+   {
+    "t": "Los recursos administrativos: principios generales",
+    "b": "Derecho Administrativo"
+   },
+   {
+    "t": "La responsabilidad patrimonial de la Administración Pública: régimen vigente",
+    "b": "Derecho Administrativo"
+   },
+   {
+    "t": "Los contratos del sector público",
+    "b": "Derecho Administrativo"
+   },
+   {
+    "t": "La jurisdicción contencioso-administrativa: naturaleza, extensión y límites",
+    "b": "Derecho Administrativo"
+   },
+   {
+    "t": "El Derecho presupuestario",
+    "b": "Gestión financiera"
+   },
+   {
+    "t": "El Presupuesto de la Seguridad Social: normativa jurídica",
+    "b": "Gestión financiera"
+   },
+   {
+    "t": "El gasto público: su regulación en la Constitución española",
+    "b": "Gestión financiera"
+   },
+   {
+    "t": "Régimen económico-financiero de la Seguridad Social (I): recursos y sistemas financieros",
+    "b": "Gestión financiera"
+   },
+   {
+    "t": "El régimen económico-financiero de la Seguridad Social (II): la gestión de los recursos financieros del sistema: normativa aplicable",
+    "b": "Gestión financiera"
+   },
+   {
+    "t": "Adaptaciones del Plan General de Contabilidad Pública a las Entidades Gestoras y Servicios Comunes de la Seguridad Social y a las Mutuas Colaboradoras con la Seguridad Social",
+    "b": "Gestión financiera"
+   },
+   {
+    "t": "Las cuentas anuales de las Entidades Gestoras, Servicios Comunes y de las Mutuas Colaboradoras con la Seguridad Social: estructura y contenido",
+    "b": "Gestión financiera"
+   },
+   {
+    "t": "El control interno de la Seguridad Social: normativa reguladora",
+    "b": "Gestión financiera"
+   },
+   {
+    "t": "El control externo de la actividad económico-financiera del sector público en España",
+    "b": "Gestión financiera"
+   },
+   {
+    "t": "El personal al servicio de las Administraciones públicas",
+    "b": "Administración de recursos humanos"
+   },
+   {
+    "t": "Selección de personal",
+    "b": "Administración de recursos humanos"
+   },
+   {
+    "t": "Situaciones administrativas",
+    "b": "Administración de recursos humanos"
+   },
+   {
+    "t": "Derechos y deberes de los funcionarios",
+    "b": "Administración de recursos humanos"
+   },
+   {
+    "t": "El sistema de retribuciones de los funcionarios",
+    "b": "Administración de recursos humanos"
+   },
+   {
+    "t": "El personal laboral al servicio de las Administraciones Públicas",
+    "b": "Administración de recursos humanos"
+   },
+   {
+    "t": "La igualdad de trato y no discriminación por razón de género en el ámbito socio-laboral",
+    "b": "Administración de recursos humanos"
+   },
+   {
+    "t": "El Gobierno Abierto: concepto, principios informadores y planes de acción de España",
+    "b": "Administración de recursos humanos"
+   },
+   {
+    "t": "El Derecho del trabajo",
+    "b": "Derecho Laboral"
+   },
+   {
+    "t": "Los convenios colectivos: concepto y clases",
+    "b": "Derecho Laboral"
+   },
+   {
+    "t": "El contrato de trabajo",
+    "b": "Derecho Laboral"
+   },
+   {
+    "t": "El salario: concepto y clases",
+    "b": "Derecho Laboral"
+   },
+   {
+    "t": "El poder de dirección del empresario y sus manifestaciones",
+    "b": "Derecho Laboral"
+   },
+   {
+    "t": "La suspensión del contrato de trabajo",
+    "b": "Derecho Laboral"
+   },
+   {
+    "t": "La extinción del contrato de trabajo y sus causas",
+    "b": "Derecho Laboral"
+   },
+   {
+    "t": "El despido del trabajador",
+    "b": "Derecho Laboral"
+   },
+   {
+    "t": "Los conflictos colectivos y su solución: especial referencia a las Administraciones públicas",
+    "b": "Derecho Laboral"
+   },
+   {
+    "t": "La Seguridad Social en la Constitución española de 1978",
+    "b": "Seguridad Social"
+   },
+   {
+    "t": "Campo de aplicación y composición del sistema de la Seguridad Social",
+    "b": "Seguridad Social"
+   },
+   {
+    "t": "Normas sobre afiliación",
+    "b": "Seguridad Social"
+   },
+   {
+    "t": "Contingencias y situaciones protegidas",
+    "b": "Seguridad Social"
+   },
+   {
+    "t": "Acción protectora",
+    "b": "Seguridad Social"
+   },
+   {
+    "t": "Requisitos generales del derecho a las prestaciones",
+    "b": "Seguridad Social"
+   },
+   {
+    "t": "Incapacidad temporal: concepto y causas que motivan esta situación",
+    "b": "Seguridad Social"
+   },
+   {
+    "t": "Prestación por nacimiento y cuidado de menor",
+    "b": "Seguridad Social"
+   },
+   {
+    "t": "Incapacidad permanente en la modalidad contributiva: concepto",
+    "b": "Seguridad Social"
+   },
+   {
+    "t": "Lesiones permanentes no incapacitantes",
+    "b": "Seguridad Social"
+   },
+   {
+    "t": "Jubilación en la modalidad contributiva: concepto",
+    "b": "Seguridad Social"
+   },
+   {
+    "t": "La protección por muerte y supervivencia",
+    "b": "Seguridad Social"
+   },
+   {
+    "t": "Prestaciones familiares",
+    "b": "Seguridad Social"
+   },
+   {
+    "t": "El Ingreso Mínimo Vital",
+    "b": "Seguridad Social"
+   },
+   {
+    "t": "Las pensiones no contributivas",
+    "b": "Seguridad Social"
+   },
+   {
+    "t": "La protección por desempleo",
+    "b": "Seguridad Social"
+   },
+   {
+    "t": "La cotización a la Seguridad Social: normas comunes del sistema",
+    "b": "Seguridad Social"
+   },
+   {
+    "t": "La gestión recaudatoria: concepto, competencia y objeto",
+    "b": "Seguridad Social"
+   },
+   {
+    "t": "La recaudación en periodo voluntario",
+    "b": "Seguridad Social"
+   },
+   {
+    "t": "La recaudación en vía ejecutiva",
+    "b": "Seguridad Social"
+   },
+   {
+    "t": "Gestión de la Seguridad Social",
+    "b": "Seguridad Social"
+   },
+   {
+    "t": "La colaboración en la gestión",
+    "b": "Seguridad Social"
+   },
+   {
+    "t": "Los regímenes especiales de la Seguridad Social integrados en el régimen general",
+    "b": "Seguridad Social"
+   },
+   {
+    "t": "Régimen Especial de los Trabajadores por Cuenta Propia o Autónomos",
+    "b": "Seguridad Social"
+   },
+   {
+    "t": "Régimen Especial de la Minería del Carbón",
+    "b": "Seguridad Social"
+   },
+   {
+    "t": "La asistencia sanitaria pública en España y en el sistema español de Seguridad Social",
+    "b": "Seguridad Social"
+   },
+   {
+    "t": "Infracciones y sanciones en materia de Seguridad Social",
+    "b": "Seguridad Social"
+   },
+   {
+    "t": "Derecho internacional de Seguridad Social",
+    "b": "Seguridad Social"
+   },
+   {
+    "t": "Las fuentes de la Seguridad Social Internacional Española",
+    "b": "Seguridad Social"
+   },
+   {
+    "t": "El trabajo de los extranjeros comunitarios y extracomunitarios: regulación vigente, régimen de trabajo y establecimiento de los extranjeros en España",
+    "b": "Seguridad Social"
+   },
+   {
+    "t": "Administración electrónica",
+    "b": "Seguridad Social"
+   },
+   {
+    "t": "La normativa relativa a la protección de datos personales",
+    "b": "Seguridad Social"
+   }
+  ]
+ }
 ];
