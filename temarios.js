@@ -1221,5 +1221,1426 @@ window.TEMARIOS = [
     "b": "Temario oficial"
    }
   ]
- }
+ },
+ {
+  "id": "aju",
+  "nombre": "Auxilio Judicial",
+  "fuente": "BOE núm. 314, 30/12/2025 (BOE-A-2025-27053), Anexo VI.c",
+  "temas": [
+   {
+    "t": "La Constitución española de 1978: Estructura y contenido",
+    "b": "Programa"
+   },
+   {
+    "t": "Derecho de igualdad y no discriminación por razón de género: especial referencia a la Ley Orgánica 3/2007, para la Igualdad Efectiva de Mujeres y Hombres",
+    "b": "Programa"
+   },
+   {
+    "t": "El Gobierno y la Administración",
+    "b": "Programa"
+   },
+   {
+    "t": "Organización territorial del Estado en la Constitución",
+    "b": "Programa"
+   },
+   {
+    "t": "La Unión Europea",
+    "b": "Programa"
+   },
+   {
+    "t": "El Poder Judicial",
+    "b": "Programa"
+   },
+   {
+    "t": "Organización y competencia del Tribunal Supremo, de la Audiencia Nacional, de los Tribunales Superiores de Justicia y de las Audiencias Provinciales",
+    "b": "Programa"
+   },
+   {
+    "t": "De los Tribunales de Instancia y del Tribunal Central de Instancia",
+    "b": "Programa"
+   },
+   {
+    "t": "La carta de Derechos de los Ciudadanos ante la Justicia",
+    "b": "Programa"
+   },
+   {
+    "t": "La modernización de la oficina judicial: Nuevo modelo de organización judicial",
+    "b": "Programa"
+   },
+   {
+    "t": "El Letrado de la Administración de Justicia en la Ley Orgánica del Poder Judicial: funciones y competencias",
+    "b": "Programa"
+   },
+   {
+    "t": "Cuerpos de Funcionarios al servicio de la Administración de Justicia",
+    "b": "Programa"
+   },
+   {
+    "t": "Los Cuerpos Generales (I): Funciones",
+    "b": "Programa"
+   },
+   {
+    "t": "Los Cuerpos Generales (II): Situaciones administrativas",
+    "b": "Programa"
+   },
+   {
+    "t": "Libertad sindical",
+    "b": "Programa"
+   },
+   {
+    "t": "Los procedimientos declarativos en la Ley de Enjuiciamiento Civil 1/2000: juicio ordinario; juicio verbal; procedimientos especiales",
+    "b": "Programa"
+   },
+   {
+    "t": "Los procedimientos de ejecución en la Ley de Enjuiciamiento Civil",
+    "b": "Programa"
+   },
+   {
+    "t": "Los procedimientos penales en la Ley de Enjuiciamiento Criminal: ordinario, abreviado, juicio sobre delitos leves y de jurado",
+    "b": "Programa"
+   },
+   {
+    "t": "Los procedimientos contencioso-administrativos: ordinario, abreviado y especiales",
+    "b": "Programa"
+   },
+   {
+    "t": "El proceso laboral",
+    "b": "Programa"
+   },
+   {
+    "t": "Los actos procesales",
+    "b": "Programa"
+   },
+   {
+    "t": "Las resoluciones de los órganos judiciales",
+    "b": "Programa"
+   },
+   {
+    "t": "Los actos de comunicación con otros Tribunales y Autoridades: oficios y mandamientos",
+    "b": "Programa"
+   },
+   {
+    "t": "Actos de comunicación a las partes y otros intervinientes en el proceso: notificaciones, requerimientos, citaciones y emplazamientos",
+    "b": "Programa"
+   },
+   {
+    "t": "El Registro Civil",
+    "b": "Programa"
+   },
+   {
+    "t": "Conceptos de archivo judicial y de documentación judicial en relación con la legislación vigente en materia de archivos judiciales",
+    "b": "Programa"
+   }
+  ]
+ },
+ {
+  "id": "tra",
+  "nombre": "Tramitación Procesal",
+  "fuente": "BOE núm. 314, 30/12/2025 (BOE-A-2025-27053), Anexo VI.b",
+  "temas": [
+   {
+    "t": "La Constitución española de 1978: Estructura y contenido",
+    "b": "Programa"
+   },
+   {
+    "t": "Derecho de igualdad y no discriminación por razón de género: especial referencia a la Ley Orgánica 3/2007, para la Igualdad Efectiva de Mujeres y Hombres",
+    "b": "Programa"
+   },
+   {
+    "t": "El Gobierno y la Administración",
+    "b": "Programa"
+   },
+   {
+    "t": "Organización territorial del Estado en la Constitución",
+    "b": "Programa"
+   },
+   {
+    "t": "La Unión Europea",
+    "b": "Programa"
+   },
+   {
+    "t": "El Poder Judicial",
+    "b": "Programa"
+   },
+   {
+    "t": "Examen de la organización y competencia del Tribunal Supremo, de la Audiencia Nacional, de los Tribunales Superiores y de las Audiencias Provinciales",
+    "b": "Programa"
+   },
+   {
+    "t": "De los Tribunales de Instancia y del Tribunal Central de Instancia",
+    "b": "Programa"
+   },
+   {
+    "t": "La carta de Derechos de los Ciudadanos ante la Justicia",
+    "b": "Programa"
+   },
+   {
+    "t": "La modernización de la oficina judicial",
+    "b": "Programa"
+   },
+   {
+    "t": "El Letrado de la Administración de Justicia en la Ley Orgánica del Poder Judicial: funciones y competencias",
+    "b": "Programa"
+   },
+   {
+    "t": "Cuerpos de Funcionarios al servicio de la Administración de Justicia",
+    "b": "Programa"
+   },
+   {
+    "t": "Los Cuerpos Generales (I): Funciones",
+    "b": "Programa"
+   },
+   {
+    "t": "Los Cuerpos Generales (II): Situaciones administrativas",
+    "b": "Programa"
+   },
+   {
+    "t": "Libertad sindical: El Sindicato en la Constitución Española",
+    "b": "Programa"
+   },
+   {
+    "t": "Medios adecuados de solución de controversias en vía no jurisdiccional",
+    "b": "Programa"
+   },
+   {
+    "t": "Los procedimientos de ejecución en la Ley de Enjuiciamiento Civil",
+    "b": "Programa"
+   },
+   {
+    "t": "Procesos especiales en la Ley de Enjuiciamiento Civil",
+    "b": "Programa"
+   },
+   {
+    "t": "La jurisdicción voluntaria: Naturaleza y clases de procedimientos",
+    "b": "Programa"
+   },
+   {
+    "t": "Los procedimientos penales en la Ley de Enjuiciamiento Criminal; ordinario, abreviado y de jurado",
+    "b": "Programa"
+   },
+   {
+    "t": "Procedimiento de juicio sobre delitos leves",
+    "b": "Programa"
+   },
+   {
+    "t": "Recurso contencioso-administrativo",
+    "b": "Programa"
+   },
+   {
+    "t": "El proceso laboral",
+    "b": "Programa"
+   },
+   {
+    "t": "Recursos",
+    "b": "Programa"
+   },
+   {
+    "t": "Los actos procesales",
+    "b": "Programa"
+   },
+   {
+    "t": "Las resoluciones de los órganos judiciales",
+    "b": "Programa"
+   },
+   {
+    "t": "Los actos de comunicación con otros Tribunales y Autoridades: oficios y mandamientos",
+    "b": "Programa"
+   },
+   {
+    "t": "Actos de comunicación a las partes y otros intervinientes en el proceso: notificaciones, requerimientos, citaciones y emplazamientos",
+    "b": "Programa"
+   },
+   {
+    "t": "El Registro Civil",
+    "b": "Programa"
+   },
+   {
+    "t": "Las inscripciones: Inscripción de nacimiento y filiación; inscripciones relativas al matrimonio; inscripción del fallecimiento",
+    "b": "Programa"
+   },
+   {
+    "t": "Conceptos de archivo judicial y de documentación judicial en relación con la legislación vigente en materia de archivos judiciales",
+    "b": "Programa"
+   },
+   {
+    "t": "Informática básica: conceptos fundamentales sobre el hardware y el software",
+    "b": "Programa"
+   },
+   {
+    "t": "Introducción al sistema operativo: el entorno Windows",
+    "b": "Programa"
+   },
+   {
+    "t": "El explorador de Windows",
+    "b": "Programa"
+   },
+   {
+    "t": "Procesadores de texto: Word 365",
+    "b": "Programa"
+   },
+   {
+    "t": "Correo electrónico: Outlook 365",
+    "b": "Programa"
+   },
+   {
+    "t": "La Red Internet: origen, evolución y estado actual",
+    "b": "Programa"
+   }
+  ]
+ },
+ {
+  "id": "gpa",
+  "nombre": "Gestión Procesal",
+  "fuente": "BOE núm. 314, 30/12/2025 (BOE-A-2025-27053), Anexo VI.a",
+  "temas": [
+   {
+    "t": "La Constitución española de 1978: Estructura y contenido",
+    "b": "Derecho Constitucional, Derechos Fundamentales y Organización del Estado"
+   },
+   {
+    "t": "Derecho de igualdad y no discriminación por razón de género: especial referencia a la Ley Orgánica 3/2007, para la Igualdad Efectiva de Mujeres y Hombres",
+    "b": "Derecho Constitucional, Derechos Fundamentales y Organización del Estado"
+   },
+   {
+    "t": "El Gobierno y la Administración",
+    "b": "Derecho Constitucional, Derechos Fundamentales y Organización del Estado"
+   },
+   {
+    "t": "Organización territorial del Estado en la Constitución",
+    "b": "Derecho Constitucional, Derechos Fundamentales y Organización del Estado"
+   },
+   {
+    "t": "La Unión Europea",
+    "b": "Derecho Constitucional, Derechos Fundamentales y Organización del Estado"
+   },
+   {
+    "t": "El Poder Judicial",
+    "b": "Organización y Estructura del Poder Judicial"
+   },
+   {
+    "t": "Examen de la organización y competencia del Tribunal Supremo, de la Audiencia Nacional, de los Tribunales Superiores y de las Audiencias Provinciales",
+    "b": "Organización y Estructura del Poder Judicial"
+   },
+   {
+    "t": "De los Tribunales de Instancia y del Tribunal Central de Instancia",
+    "b": "Organización y Estructura del Poder Judicial"
+   },
+   {
+    "t": "La Justicia de Paz",
+    "b": "Organización y Estructura del Poder Judicial"
+   },
+   {
+    "t": "La carta de Derechos de los Ciudadanos ante la Justicia",
+    "b": "Organización y Estructura del Poder Judicial"
+   },
+   {
+    "t": "La modernización de la oficina judicial",
+    "b": "Organización y Estructura del Poder Judicial"
+   },
+   {
+    "t": "El Letrado de la Administración de Justicia en la Ley Orgánica del Poder Judicial: funciones y competencias",
+    "b": "Organización y Estructura del Poder Judicial"
+   },
+   {
+    "t": "Cuerpos de Funcionarios al servicio de la Administración de Justicia",
+    "b": "Organización y Estructura del Poder Judicial"
+   },
+   {
+    "t": "Los Cuerpos Generales (I): Funciones",
+    "b": "Organización y Estructura del Poder Judicial"
+   },
+   {
+    "t": "Los Cuerpos Generales (II): Situaciones administrativas",
+    "b": "Organización y Estructura del Poder Judicial"
+   },
+   {
+    "t": "Libertad sindical: El Sindicato en la Constitución Española",
+    "b": "Organización y Estructura del Poder Judicial"
+   },
+   {
+    "t": "Cuestiones generales sobre el proceso civil: Las partes en el proceso civil: Capacidad procesal y capacidad para ser parte",
+    "b": "Normas Comunes a todos los Procedimientos Civiles"
+   },
+   {
+    "t": "La representación y sus clases",
+    "b": "Normas Comunes a todos los Procedimientos Civiles"
+   },
+   {
+    "t": "Jurisdicción y competencia",
+    "b": "Normas Comunes a todos los Procedimientos Civiles"
+   },
+   {
+    "t": "Los actos procesales",
+    "b": "Normas Comunes a todos los Procedimientos Civiles"
+   },
+   {
+    "t": "Las resoluciones de los órganos judiciales",
+    "b": "Normas Comunes a todos los Procedimientos Civiles"
+   },
+   {
+    "t": "Los actos de comunicación con otros Tribunales y Autoridades: Oficios y mandamientos",
+    "b": "Normas Comunes a todos los Procedimientos Civiles"
+   },
+   {
+    "t": "Actos de comunicación a las partes y otros intervinientes en el proceso: Notificaciones, requerimientos, citaciones y emplazamientos",
+    "b": "Normas Comunes a todos los Procedimientos Civiles"
+   },
+   {
+    "t": "Conceptos de archivo judicial y de documentación judicial en relación con la legislación vigente en materia de archivos judiciales",
+    "b": "Normas Comunes a todos los Procedimientos Civiles"
+   },
+   {
+    "t": "Los procedimientos declarativos en la Ley de Enjuiciamiento Civil 1/2000: Diligencias preparatorias, diligencias preliminares",
+    "b": "Procedimientos Civiles"
+   },
+   {
+    "t": "Juicio ordinario",
+    "b": "Procedimientos Civiles"
+   },
+   {
+    "t": "El juicio verbal",
+    "b": "Procedimientos Civiles"
+   },
+   {
+    "t": "Procesos especiales: Procedimientos para la división judicial de patrimonios: A) De la división de la herencia",
+    "b": "Procedimientos Civiles"
+   },
+   {
+    "t": "Procesos especiales: El proceso monitorio",
+    "b": "Procedimientos Civiles"
+   },
+   {
+    "t": "Los procesos matrimoniales y sus clases",
+    "b": "Procedimientos Civiles"
+   },
+   {
+    "t": "Procedimientos de jurisdicción voluntaria: la Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria",
+    "b": "Procedimientos Civiles"
+   },
+   {
+    "t": "Los recursos",
+    "b": "Procedimientos Civiles"
+   },
+   {
+    "t": "El recurso de casación",
+    "b": "Procedimientos Civiles"
+   },
+   {
+    "t": "La ejecución forzosa",
+    "b": "Procedimientos Civiles"
+   },
+   {
+    "t": "Ejecución dineraria",
+    "b": "Procedimientos Civiles"
+   },
+   {
+    "t": "El procedimiento de apremio",
+    "b": "Procedimientos Civiles"
+   },
+   {
+    "t": "Ejecuciones no dinerarias",
+    "b": "Procedimientos Civiles"
+   },
+   {
+    "t": "Las medidas cautelares: Concepto",
+    "b": "Procedimientos Civiles"
+   },
+   {
+    "t": "Costas y gastos procesales",
+    "b": "Procedimientos Civiles"
+   },
+   {
+    "t": "El Registro Civil: legislación vigente",
+    "b": "Registro Civil"
+   },
+   {
+    "t": "Los asientos registrales y sus clases: reglas generales para su práctica, inscripciones, anotaciones registrales y cancelaciones",
+    "b": "Registro Civil"
+   },
+   {
+    "t": "Publicidad del Registro Civil: medios de publicidad",
+    "b": "Registro Civil"
+   },
+   {
+    "t": "El sistema procesal penal de la Ley de Enjuiciamiento Criminal: Principio del juez imparcial, separación de instrucción y enjuiciamiento",
+    "b": "Procedimiento Penal"
+   },
+   {
+    "t": "Las partes en el proceso penal: Ministerio Fiscal; acusador particular; perjudicado y acción popular; acusador privado",
+    "b": "Procedimiento Penal"
+   },
+   {
+    "t": "El Sumario: Incoación del proceso",
+    "b": "Procedimiento Penal"
+   },
+   {
+    "t": "Las medidas cautelares personales en el proceso penal",
+    "b": "Procedimiento Penal"
+   },
+   {
+    "t": "El denominado período intermedio; auto de conclusión del sumario; eventual revocación del auto y nuevas diligencias y resoluciones",
+    "b": "Procedimiento Penal"
+   },
+   {
+    "t": "La prueba en el proceso penal",
+    "b": "Procedimiento Penal"
+   },
+   {
+    "t": "El procedimiento abreviado: Información de derechos, prueba anticipada",
+    "b": "Procedimiento Penal"
+   },
+   {
+    "t": "Procedimiento para el enjuiciamiento rápido de determinados delitos: Ámbito de aplicación",
+    "b": "Procedimiento Penal"
+   },
+   {
+    "t": "El proceso ante el Tribunal del Jurado",
+    "b": "Procedimiento Penal"
+   },
+   {
+    "t": "La tutela judicial ante los Tribunales de Instancia –Secciones de violencia sobre la mujer–",
+    "b": "Procedimiento Penal"
+   },
+   {
+    "t": "El procedimiento de Responsabilidad Penal del Menor",
+    "b": "Procedimiento Penal"
+   },
+   {
+    "t": "Tramitación del juicio sobre delitos leves",
+    "b": "Procedimiento Penal"
+   },
+   {
+    "t": "Régimen general de recursos en el proceso penal",
+    "b": "Procedimiento Penal"
+   },
+   {
+    "t": "La ejecución de sentencias penales",
+    "b": "Procedimiento Penal"
+   },
+   {
+    "t": "Breve referencia del recurso contencioso-administrativo",
+    "b": "Procedimiento Contencioso Administrativo y Laboral"
+   },
+   {
+    "t": "Recurso contencioso-administrativo: Capacidad procesal, legitimación, representación y defensa",
+    "b": "Procedimiento Contencioso Administrativo y Laboral"
+   },
+   {
+    "t": "Recurso contencioso-administrativo: Diligencias preliminares",
+    "b": "Procedimiento Contencioso Administrativo y Laboral"
+   },
+   {
+    "t": "Recurso contencioso-administrativo: Demanda y contestación",
+    "b": "Procedimiento Contencioso Administrativo y Laboral"
+   },
+   {
+    "t": "El procedimiento abreviado en el ámbito contencioso-administrativo",
+    "b": "Procedimiento Contencioso Administrativo y Laboral"
+   },
+   {
+    "t": "Los recursos en el proceso contencioso administrativo",
+    "b": "Procedimiento Contencioso Administrativo y Laboral"
+   },
+   {
+    "t": "Procedimientos especiales: Procedimientos para la protección de los derechos fundamentales de las personas",
+    "b": "Procedimiento Contencioso Administrativo y Laboral"
+   },
+   {
+    "t": "Disposiciones comunes a los procedimientos contencioso-administrativos: Plazos",
+    "b": "Procedimiento Contencioso Administrativo y Laboral"
+   },
+   {
+    "t": "El proceso laboral: Principios que lo informan",
+    "b": "Procedimiento Contencioso Administrativo y Laboral"
+   },
+   {
+    "t": "La evitación del proceso: Conciliación previa y reclamación administrativa previa",
+    "b": "Procedimiento Contencioso Administrativo y Laboral"
+   },
+   {
+    "t": "Procesos especiales: Despidos, Seguridad Social, Conflictos Colectivos, Impugnación de los convenios colectivos",
+    "b": "Procedimiento Contencioso Administrativo y Laboral"
+   },
+   {
+    "t": "El Concurso de acreedores",
+    "b": "Normativa sobre Derecho Mercantil"
+   }
+  ]
+ },
+ {
+  "id": "hac",
+  "nombre": "Agentes de Hacienda",
+  "fuente": "Agentes de Hacienda BOE núm. 317, 23/12/2026 (BOE-A-2026-26950), Anexo I",
+  "temas": [
+   {
+    "t": "La Constitución Española de 1978: Estructura y contenido",
+    "b": "Organización del Estado y funcionamiento de la Administración General del Estado"
+   },
+   {
+    "t": "Las Cortes Generales: Composición, atribuciones y funcionamiento",
+    "b": "Organización del Estado y funcionamiento de la Administración General del Estado"
+   },
+   {
+    "t": "El Gobierno: Nombramiento y cese",
+    "b": "Organización del Estado y funcionamiento de la Administración General del Estado"
+   },
+   {
+    "t": "La organización territorial del Estado",
+    "b": "Organización del Estado y funcionamiento de la Administración General del Estado"
+   },
+   {
+    "t": "El funcionamiento electrónico del sector público",
+    "b": "Organización del Estado y funcionamiento de la Administración General del Estado"
+   },
+   {
+    "t": "Políticas de igualdad de género, no discriminación y contra la violencia de género",
+    "b": "Organización del Estado y funcionamiento de la Administración General del Estado"
+   },
+   {
+    "t": "Régimen jurídico del personal al servicio de las Administraciones Públicas",
+    "b": "Organización del Estado y funcionamiento de la Administración General del Estado"
+   },
+   {
+    "t": "Las fuentes del Derecho Administrativo",
+    "b": "Derecho Administrativo General"
+   },
+   {
+    "t": "Los actos administrativos",
+    "b": "Derecho Administrativo General"
+   },
+   {
+    "t": "El procedimiento administrativo común",
+    "b": "Derecho Administrativo General"
+   },
+   {
+    "t": "Las fases del procedimiento administrativo: Iniciación, ordenación, instrucción y finalización",
+    "b": "Derecho Administrativo General"
+   },
+   {
+    "t": "Los recursos administrativos: concepto y clases",
+    "b": "Derecho Administrativo General"
+   },
+   {
+    "t": "El sistema fiscal español",
+    "b": "Organización de la Hacienda Pública y Derecho Tributario"
+   },
+   {
+    "t": "La Agencia Estatal de Administración Tributaria: creación, naturaleza, objetivos, funciones y organización",
+    "b": "Organización de la Hacienda Pública y Derecho Tributario"
+   },
+   {
+    "t": "Derecho Tributario: concepto y contenido",
+    "b": "Organización de la Hacienda Pública y Derecho Tributario"
+   },
+   {
+    "t": "Obligaciones tributarias formales",
+    "b": "Organización de la Hacienda Pública y Derecho Tributario"
+   },
+   {
+    "t": "Información y Asistencia a los obligados tributarios",
+    "b": "Organización de la Hacienda Pública y Derecho Tributario"
+   },
+   {
+    "t": "Las declaraciones tributarias: concepto y clases",
+    "b": "Organización de la Hacienda Pública y Derecho Tributario"
+   },
+   {
+    "t": "Actuaciones y procedimiento de gestión tributaria",
+    "b": "Organización de la Hacienda Pública y Derecho Tributario"
+   },
+   {
+    "t": "Actuaciones y procedimiento de inspección: funciones y facultades",
+    "b": "Organización de la Hacienda Pública y Derecho Tributario"
+   },
+   {
+    "t": "La extinción de la deuda tributaria (I)",
+    "b": "Organización de la Hacienda Pública y Derecho Tributario"
+   },
+   {
+    "t": "La extinción de la deuda tributaria (II)",
+    "b": "Organización de la Hacienda Pública y Derecho Tributario"
+   },
+   {
+    "t": "Las actuaciones y el procedimiento de recaudación tributaria: la recaudación en período ejecutivo",
+    "b": "Organización de la Hacienda Pública y Derecho Tributario"
+   },
+   {
+    "t": "El embargo",
+    "b": "Organización de la Hacienda Pública y Derecho Tributario"
+   },
+   {
+    "t": "La potestad sancionadora en materia tributaria",
+    "b": "Organización de la Hacienda Pública y Derecho Tributario"
+   },
+   {
+    "t": "Revisión en vía administrativa",
+    "b": "Organización de la Hacienda Pública y Derecho Tributario"
+   },
+   {
+    "t": "El Impuesto sobre la Renta de las Personas Físicas (I)",
+    "b": "Organización de la Hacienda Pública y Derecho Tributario"
+   },
+   {
+    "t": "El Impuesto sobre la Renta de las Personas Físicas (II): clases de renta",
+    "b": "Organización de la Hacienda Pública y Derecho Tributario"
+   },
+   {
+    "t": "El Impuesto sobre Sociedades: naturaleza y ámbito de aplicación",
+    "b": "Organización de la Hacienda Pública y Derecho Tributario"
+   },
+   {
+    "t": "El Impuesto sobre el Valor Añadido (I)",
+    "b": "Organización de la Hacienda Pública y Derecho Tributario"
+   },
+   {
+    "t": "El Impuesto sobre el Valor Añadido (II)",
+    "b": "Organización de la Hacienda Pública y Derecho Tributario"
+   },
+   {
+    "t": "La Aduana: representación aduanera",
+    "b": "Organización de la Hacienda Pública y Derecho Tributario"
+   }
+  ]
+ },
+ {
+  "id": "ip",
+  "nombre": "Ayudantes de Instituciones Penitenciarias",
+  "fuente": "BOE núm. 148, 18/06/2026 (BOE-A-2026-13226), Anexo I",
+  "temas": [
+   {
+    "t": "La Constitución Española de 1978: principios generales, estructura y contenido",
+    "b": "Organización del Estado. Derecho Administrativo General. Gestión de Personal y Gestión Financiera"
+   },
+   {
+    "t": "El Poder Judicial",
+    "b": "Organización del Estado. Derecho Administrativo General. Gestión de Personal y Gestión Financiera"
+   },
+   {
+    "t": "El Gobierno: El Consejo de Ministros, el Presidente del Gobierno, los Ministros, otros miembros",
+    "b": "Organización del Estado. Derecho Administrativo General. Gestión de Personal y Gestión Financiera"
+   },
+   {
+    "t": "La Organización Territorial del Estado: La ordenación del territorio del Estado en la Constitución actual",
+    "b": "Organización del Estado. Derecho Administrativo General. Gestión de Personal y Gestión Financiera"
+   },
+   {
+    "t": "La Unión Europea: Tratados originarios y modificativos",
+    "b": "Organización del Estado. Derecho Administrativo General. Gestión de Personal y Gestión Financiera"
+   },
+   {
+    "t": "Estructura orgánica del Ministerio de Interior",
+    "b": "Organización del Estado. Derecho Administrativo General. Gestión de Personal y Gestión Financiera"
+   },
+   {
+    "t": "El personal de Instituciones Penitenciarias: Los diferentes cuerpos de funcionarios",
+    "b": "Organización del Estado. Derecho Administrativo General. Gestión de Personal y Gestión Financiera"
+   },
+   {
+    "t": "Régimen jurídico del personal al servicio de las Administraciones Públicas",
+    "b": "Organización del Estado. Derecho Administrativo General. Gestión de Personal y Gestión Financiera"
+   },
+   {
+    "t": "El acceso al empleo público: Principios rectores y requisitos generales",
+    "b": "Organización del Estado. Derecho Administrativo General. Gestión de Personal y Gestión Financiera"
+   },
+   {
+    "t": "Los contratos del Sector Público: conceptos y clases",
+    "b": "Organización del Estado. Derecho Administrativo General. Gestión de Personal y Gestión Financiera"
+   },
+   {
+    "t": "Ley 45/2015, de 14 de octubre, de Voluntariado",
+    "b": "Organización del Estado. Derecho Administrativo General. Gestión de Personal y Gestión Financiera"
+   },
+   {
+    "t": "Políticas Públicas",
+    "b": "Organización del Estado. Derecho Administrativo General. Gestión de Personal y Gestión Financiera"
+   },
+   {
+    "t": "El Gobierno abierto",
+    "b": "Organización del Estado. Derecho Administrativo General. Gestión de Personal y Gestión Financiera"
+   },
+   {
+    "t": "La actividad de las Administraciones Públicas",
+    "b": "Organización del Estado. Derecho Administrativo General. Gestión de Personal y Gestión Financiera"
+   },
+   {
+    "t": "Las fuentes del Derecho Administrativo",
+    "b": "Organización del Estado. Derecho Administrativo General. Gestión de Personal y Gestión Financiera"
+   },
+   {
+    "t": "El Régimen Jurídico de las Administraciones Públicas",
+    "b": "Organización del Estado. Derecho Administrativo General. Gestión de Personal y Gestión Financiera"
+   },
+   {
+    "t": "El Presupuesto: concepto",
+    "b": "Organización del Estado. Derecho Administrativo General. Gestión de Personal y Gestión Financiera"
+   },
+   {
+    "t": "El Derecho Penal",
+    "b": "Derecho Penal"
+   },
+   {
+    "t": "Delitos: Concepto y clases",
+    "b": "Derecho Penal"
+   },
+   {
+    "t": "De las personas criminalmente responsables de los delitos",
+    "b": "Derecho Penal"
+   },
+   {
+    "t": "De las formas de suspensión de la ejecución de las penas privativas de libertad",
+    "b": "Derecho Penal"
+   },
+   {
+    "t": "Principales delitos (1): El homicidio y sus formas",
+    "b": "Derecho Penal"
+   },
+   {
+    "t": "Principales delitos (2): De las torturas y otros delitos contra la integridad moral",
+    "b": "Derecho Penal"
+   },
+   {
+    "t": "Delitos contra la Administración Pública",
+    "b": "Derecho Penal"
+   },
+   {
+    "t": "Delitos contra la Administración de Justicia",
+    "b": "Derecho Penal"
+   },
+   {
+    "t": "La jurisdicción penal",
+    "b": "Derecho Penal"
+   },
+   {
+    "t": "El denominado procedimiento ordinario: Principios fundamentales, ámbito de aplicación y fases",
+    "b": "Derecho Penal"
+   },
+   {
+    "t": "La regulación supranacional en materia penitenciaria: Convenios, Tratados, Pactos, Declaraciones y Recomendaciones",
+    "b": "Derecho Penitenciario"
+   },
+   {
+    "t": "El Derecho Penitenciario: Concepto, contenido y fuentes",
+    "b": "Derecho Penitenciario"
+   },
+   {
+    "t": "La relación jurídico-penitenciaria: naturaleza y fundamento",
+    "b": "Derecho Penitenciario"
+   },
+   {
+    "t": "Prestaciones de la Administración Penitenciaria",
+    "b": "Derecho Penitenciario"
+   },
+   {
+    "t": "El Régimen Penitenciario (1): Concepto y principios inspiradores",
+    "b": "Derecho Penitenciario"
+   },
+   {
+    "t": "El Régimen Penitenciario (2)",
+    "b": "Derecho Penitenciario"
+   },
+   {
+    "t": "Clasificación de los distintos tipos de establecimientos y sus características",
+    "b": "Derecho Penitenciario"
+   },
+   {
+    "t": "El régimen cerrado: Criterios de aplicación y características",
+    "b": "Derecho Penitenciario"
+   },
+   {
+    "t": "El Tratamiento Penitenciario (1): Concepto, fines y principios inspiradores",
+    "b": "Derecho Penitenciario"
+   },
+   {
+    "t": "El Tratamiento Penitenciario (2): Elementos y programas de tratamiento",
+    "b": "Derecho Penitenciario"
+   },
+   {
+    "t": "La relación laboral en el medio penitenciario: Características",
+    "b": "Derecho Penitenciario"
+   },
+   {
+    "t": "Los permisos de salida: Concepto y naturaleza",
+    "b": "Derecho Penitenciario"
+   },
+   {
+    "t": "Libertad y excarcelación en sus distintas formas",
+    "b": "Derecho Penitenciario"
+   },
+   {
+    "t": "Formas especiales de ejecución de la pena de prisión: Modos de internamiento, características y criterios para su asignación",
+    "b": "Derecho Penitenciario"
+   },
+   {
+    "t": "El régimen disciplinario: Principios generales y ámbito de aplicación",
+    "b": "Derecho Penitenciario"
+   },
+   {
+    "t": "El control de la actividad penitenciaria por el Juez de Vigilancia: Normativa vigente",
+    "b": "Derecho Penitenciario"
+   },
+   {
+    "t": "El modelo organizativo penitenciario: estructura y régimen jurídico",
+    "b": "Derecho Penitenciario"
+   },
+   {
+    "t": "El régimen administrativo de los Establecimientos Penitenciarios (1)",
+    "b": "Derecho Penitenciario"
+   },
+   {
+    "t": "El régimen administrativo de los Establecimientos Penitenciarios (2)",
+    "b": "Derecho Penitenciario"
+   },
+   {
+    "t": "El régimen económico de los Establecimientos Penitenciarios: Principios generales y régimen patrimonial",
+    "b": "Derecho Penitenciario"
+   },
+   {
+    "t": "Elementos de la conducta humana",
+    "b": "Conducta humana"
+   },
+   {
+    "t": "Organización social de la prisión: Control formal e informal",
+    "b": "Conducta humana"
+   },
+   {
+    "t": "El comportamiento social",
+    "b": "Conducta humana"
+   }
+  ]
+ },
+ {
+  "id": "ipe",
+  "nombre": "Cuerpo Especial de Instituciones Penitenciarias (A2)",
+  "fuente": "BOE 16/12/2026 (BOE-A-2026-26508), Anexo I",
+  "temas": [
+   {
+    "t": "La Constitución Española de 1978: Características, estructura, principios y valores fundamentales",
+    "b": "Organización del Estado y Unión Europea"
+   },
+   {
+    "t": "La Corona",
+    "b": "Organización del Estado y Unión Europea"
+   },
+   {
+    "t": "El poder judicial",
+    "b": "Organización del Estado y Unión Europea"
+   },
+   {
+    "t": "El Gobierno: organización y competencias",
+    "b": "Organización del Estado y Unión Europea"
+   },
+   {
+    "t": "Las Comunidades Autónomas",
+    "b": "Organización del Estado y Unión Europea"
+   },
+   {
+    "t": "El Ministerio del Interior: estructura orgánica",
+    "b": "Organización del Estado y Unión Europea"
+   },
+   {
+    "t": "La Unión Europea",
+    "b": "Organización del Estado y Unión Europea"
+   },
+   {
+    "t": "El Parlamento Europeo",
+    "b": "Organización del Estado y Unión Europea"
+   },
+   {
+    "t": "La regulación supranacional en materia penitenciaria",
+    "b": "Derecho Penitenciario"
+   },
+   {
+    "t": "El Derecho Penitenciario: Concepto, contenido y fuentes",
+    "b": "Derecho Penitenciario"
+   },
+   {
+    "t": "Prestaciones de la Administración Penitenciaria",
+    "b": "Derecho Penitenciario"
+   },
+   {
+    "t": "Los Establecimientos Penitenciarios",
+    "b": "Derecho Penitenciario"
+   },
+   {
+    "t": "Conducciones y traslados",
+    "b": "Derecho Penitenciario"
+   },
+   {
+    "t": "Comunicaciones y visitas",
+    "b": "Derecho Penitenciario"
+   },
+   {
+    "t": "Información, quejas y recursos",
+    "b": "Derecho Penitenciario"
+   },
+   {
+    "t": "Régimen penitenciario: concepto, fines y tipos",
+    "b": "Derecho Penitenciario"
+   },
+   {
+    "t": "Clasificación en grados y régimen de salidas",
+    "b": "Derecho Penitenciario"
+   },
+   {
+    "t": "Régimen abierto",
+    "b": "Derecho Penitenciario"
+   },
+   {
+    "t": "Formas especiales de ejecución",
+    "b": "Derecho Penitenciario"
+   },
+   {
+    "t": "El Tratamiento Penitenciario: Concepto, fines y principios inspiradores",
+    "b": "Derecho Penitenciario"
+   },
+   {
+    "t": "Elementos y programas de tratamiento",
+    "b": "Derecho Penitenciario"
+   },
+   {
+    "t": "Los permisos de salida: Concepto, naturaleza y clases",
+    "b": "Derecho Penitenciario"
+   },
+   {
+    "t": "Los beneficios penitenciarios: Concepto, naturaleza y clases",
+    "b": "Derecho Penitenciario"
+   },
+   {
+    "t": "Suspensión de la ejecución del resto de la pena de prisión y concesión de la libertad condicional: Concepto, naturaleza, requisitos de concesión y cómputo de plazos",
+    "b": "Derecho Penitenciario"
+   },
+   {
+    "t": "El control de la actividad penitenciaria por el Juez de Vigilancia: Normativa vigente",
+    "b": "Derecho Penitenciario"
+   },
+   {
+    "t": "El modelo organizativo penitenciario: estructura y régimen jurídico",
+    "b": "Derecho Penitenciario"
+   },
+   {
+    "t": "Funciones generales atribuidas al personal dependiente de Instituciones Penitenciarias en relación con los diferentes puestos de trabajo en los Establecimientos Penitenciarios y otras unidades dependientes de los mismos",
+    "b": "Derecho Penitenciario"
+   },
+   {
+    "t": "La oficina de servicio interior",
+    "b": "Derecho Penitenciario"
+   },
+   {
+    "t": "Régimen disciplinario",
+    "b": "Derecho Penitenciario"
+   },
+   {
+    "t": "El régimen administrativo de los Establecimientos Penitenciarios",
+    "b": "Derecho Penitenciario"
+   },
+   {
+    "t": "El Derecho Penal",
+    "b": "Derecho Penal"
+   },
+   {
+    "t": "La teoría jurídica del delito",
+    "b": "Derecho Penal"
+   },
+   {
+    "t": "El dolo",
+    "b": "Derecho Penal"
+   },
+   {
+    "t": "Culpabilidad y su fundamento",
+    "b": "Derecho Penal"
+   },
+   {
+    "t": "El delito imprudente",
+    "b": "Derecho Penal"
+   },
+   {
+    "t": "Las penas: Concepto y fines",
+    "b": "Derecho Penal"
+   },
+   {
+    "t": "Acumulación de condenas",
+    "b": "Derecho Penal"
+   },
+   {
+    "t": "Las penas privativas de derechos",
+    "b": "Derecho Penal"
+   },
+   {
+    "t": "Las medidas de seguridad: Clases y aplicación",
+    "b": "Derecho Penal"
+   },
+   {
+    "t": "El homicidio y sus formas",
+    "b": "Derecho Penal"
+   },
+   {
+    "t": "Delitos contra la libertad: Detenciones ilegales y secuestros",
+    "b": "Derecho Penal"
+   },
+   {
+    "t": "Delitos contra la libertad sexual",
+    "b": "Derecho Penal"
+   },
+   {
+    "t": "Omisión del deber de socorro",
+    "b": "Derecho Penal"
+   },
+   {
+    "t": "Delitos contra el patrimonio y contra el orden socioeconómico (1): Robo con fuerza en las cosas",
+    "b": "Derecho Penal"
+   },
+   {
+    "t": "Delitos contra el honor: calumnia e injuria",
+    "b": "Derecho Penal"
+   },
+   {
+    "t": "Delitos contra la salud pública",
+    "b": "Derecho Penal"
+   },
+   {
+    "t": "Delitos contra la Administración Pública",
+    "b": "Derecho Penal"
+   },
+   {
+    "t": "Delitos contra la Administración de Justicia",
+    "b": "Derecho Penal"
+   },
+   {
+    "t": "La jurisdicción penal",
+    "b": "Derecho Procesal"
+   },
+   {
+    "t": "El denominado procedimiento ordinario: Principios fundamentales, ámbito de aplicación y fases",
+    "b": "Derecho Procesal"
+   },
+   {
+    "t": "Teoría general de los recursos",
+    "b": "Derecho Procesal"
+   },
+   {
+    "t": "La oficina de gestión penitenciaria: Organización",
+    "b": "Gestión Penitenciaria"
+   },
+   {
+    "t": "Organización y procedimiento de gestión de los Departamentos de Trabajo Social de los Establecimientos Penitenciarios",
+    "b": "Gestión Penitenciaria"
+   },
+   {
+    "t": "La pena de localización permanente",
+    "b": "Gestión Penitenciaria"
+   },
+   {
+    "t": "Régimen económico y administrativo de los centros penitenciarios",
+    "b": "Gestión Penitenciaria"
+   },
+   {
+    "t": "La relación laboral especial penitenciaria",
+    "b": "Gestión Penitenciaria"
+   },
+   {
+    "t": "Especialidades de la gestión de los servicios de alimentación y economato bajo la fórmula de taller productivo",
+    "b": "Gestión Penitenciaria"
+   },
+   {
+    "t": "El itinerario formativo del interno: la Formación Profesional Laboral, las acciones de Inserción Laboral y los programas de Acompañamiento",
+    "b": "Gestión Penitenciaria"
+   },
+   {
+    "t": "Régimen económico-financiero de la Entidad Estatal del Derecho Público Trabajo Penitenciario y Formación para el Empleo (TPFE)",
+    "b": "Gestión Penitenciaria"
+   },
+   {
+    "t": "La vigilancia electrónica: Cámaras CCTV y Video-sensores",
+    "b": "Gestión Penitenciaria"
+   },
+   {
+    "t": "Políticas sociales de igualdad de género y no discriminación",
+    "b": "Políticas Públicas"
+   },
+   {
+    "t": "La Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno",
+    "b": "Políticas Públicas"
+   },
+   {
+    "t": "La protección de datos personales",
+    "b": "Políticas Públicas"
+   },
+   {
+    "t": "Régimen jurídico del personal al servicio de las Administraciones Públicas",
+    "b": "Administración de Recursos Humanos"
+   },
+   {
+    "t": "Derechos y deberes de los empleados públicos",
+    "b": "Administración de Recursos Humanos"
+   },
+   {
+    "t": "El acceso al empleo público: principios rectores y requisitos generales",
+    "b": "Administración de Recursos Humanos"
+   },
+   {
+    "t": "La adquisición y pérdida de la condición de funcionario público",
+    "b": "Administración de Recursos Humanos"
+   },
+   {
+    "t": "Situaciones administrativas de los funcionarios",
+    "b": "Administración de Recursos Humanos"
+   },
+   {
+    "t": "Retribuciones de los funcionarios públicos",
+    "b": "Administración de Recursos Humanos"
+   },
+   {
+    "t": "Régimen disciplinario",
+    "b": "Administración de Recursos Humanos"
+   },
+   {
+    "t": "La Seguridad Social",
+    "b": "Administración de Recursos Humanos"
+   },
+   {
+    "t": "El personal laboral de las Administraciones Públicas: Régimen jurídico",
+    "b": "Administración de Recursos Humanos"
+   },
+   {
+    "t": "La libertad sindical",
+    "b": "Administración de Recursos Humanos"
+   },
+   {
+    "t": "Conceptos básicos sobre seguridad y salud en el trabajo: trabajo y salud",
+    "b": "Administración de Recursos Humanos"
+   },
+   {
+    "t": "Las fuentes del Derecho Administrativo",
+    "b": "Derecho Administrativo"
+   },
+   {
+    "t": "El reglamento: Concepto y justificación",
+    "b": "Derecho Administrativo"
+   },
+   {
+    "t": "El acto administrativo: Concepto, elementos y clasificación",
+    "b": "Derecho Administrativo"
+   },
+   {
+    "t": "El procedimiento administrativo: concepto, naturaleza y caracterización",
+    "b": "Derecho Administrativo"
+   },
+   {
+    "t": "La revisión de los actos en vía administrativa",
+    "b": "Derecho Administrativo"
+   },
+   {
+    "t": "La responsabilidad patrimonial de las Administraciones Públicas a tenor de lo dispuesto en la Ley 39/2015 de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas y de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+    "b": "Derecho Administrativo"
+   },
+   {
+    "t": "Ley de Contratos del Sector Público: Objeto y ámbito de aplicación",
+    "b": "Derecho Administrativo"
+   },
+   {
+    "t": "Partes en el contrato administrativo",
+    "b": "Derecho Administrativo"
+   },
+   {
+    "t": "Preparación de los contratos de las Administraciones Públicas",
+    "b": "Derecho Administrativo"
+   },
+   {
+    "t": "Efectos, cumplimiento y extinción de los contratos administrativos",
+    "b": "Derecho Administrativo"
+   },
+   {
+    "t": "Procedimientos y formas de la actividad administrativa",
+    "b": "Derecho Administrativo"
+   },
+   {
+    "t": "El régimen patrimonial de las Administraciones Públicas",
+    "b": "Derecho Administrativo"
+   },
+   {
+    "t": "La jurisdicción contencioso-administrativa",
+    "b": "Derecho Administrativo"
+   },
+   {
+    "t": "El presupuesto",
+    "b": "Gestión Financiera"
+   },
+   {
+    "t": "El presupuesto del Estado",
+    "b": "Gestión Financiera"
+   },
+   {
+    "t": "Modificaciones presupuestarias",
+    "b": "Gestión Financiera"
+   },
+   {
+    "t": "Procedimiento administrativo de ejecución del presupuesto del gasto",
+    "b": "Gestión Financiera"
+   },
+   {
+    "t": "Control del gasto público en España",
+    "b": "Gestión Financiera"
+   },
+   {
+    "t": "Gastos para la compra de bienes y servicios",
+    "b": "Gestión Financiera"
+   },
+   {
+    "t": "Contabilidad pública",
+    "b": "Gestión Financiera"
+   }
+  ]
+ },
+ {
+ "id": "adss",
+ "nombre": "Administrativo de la Seguridad Social",
+ "fuente": "Cuerpo Administrativo de la Seguridad Social · BOE de 24/12/2026 (BOE-A-2026-27055), Anexo I",
+ "temas": [
+  {
+   "t": "La Constitución Española de 1978: Estructura y contenido",
+   "b": "Temario general"
+  },
+  {
+   "t": "Derechos y deberes fundamentales",
+   "b": "Temario general"
+  },
+  {
+   "t": "El Tribunal Constitucional",
+   "b": "Temario general"
+  },
+  {
+   "t": "La Corona",
+   "b": "Temario general"
+  },
+  {
+   "t": "El poder legislativo",
+   "b": "Temario general"
+  },
+  {
+   "t": "El Poder Judicial",
+   "b": "Temario general"
+  },
+  {
+   "t": "El poder ejecutivo",
+   "b": "Temario general"
+  },
+  {
+   "t": "La Administración General del Estado",
+   "b": "Temario general"
+  },
+  {
+   "t": "La organización territorial del Estado",
+   "b": "Temario general"
+  },
+  {
+   "t": "Las Instituciones de la Unión Europea: El Consejo, el Parlamento Europeo, la Comisión, el Tribunal de Justicia",
+   "b": "Temario general"
+  },
+  {
+   "t": "Las fuentes del derecho de la Unión Europea",
+   "b": "Temario general"
+  },
+  {
+   "t": "El Ministerio de Inclusión, Seguridad Social y Migraciones",
+   "b": "Temario general"
+  },
+  {
+   "t": "Las fuentes del Derecho Administrativo",
+   "b": "Temario general"
+  },
+  {
+   "t": "La ley",
+   "b": "Temario general"
+  },
+  {
+   "t": "Los actos administrativos",
+   "b": "Temario general"
+  },
+  {
+   "t": "El procedimiento administrativo común",
+   "b": "Temario general"
+  },
+  {
+   "t": "Las fases del procedimiento administrativo: Iniciación, ordenación, instrucción y finalización",
+   "b": "Temario general"
+  },
+  {
+   "t": "Los recursos administrativos: concepto y clases",
+   "b": "Temario general"
+  },
+  {
+   "t": "El personal al servicio de las Administraciones públicas: concepto y clases",
+   "b": "Temario general"
+  },
+  {
+   "t": "Atención al público",
+   "b": "Temario general"
+  },
+  {
+   "t": "Políticas de igualdad y contra la violencia de género",
+   "b": "Temario general"
+  },
+  {
+   "t": "Normativa reguladora de la protección de datos personales: principios, derechos de las personas y ejercicios de los derechos",
+   "b": "Temario general"
+  },
+  {
+   "t": "El funcionamiento electrónico del sector público",
+   "b": "Temario general"
+  },
+  {
+   "t": "La Seguridad Social en la Constitución española de 1978",
+   "b": "Temario específico Seguridad Social"
+  },
+  {
+   "t": "Campo de aplicación y composición del sistema de la Seguridad Social",
+   "b": "Temario específico Seguridad Social"
+  },
+  {
+   "t": "Normas sobre afiliación",
+   "b": "Temario específico Seguridad Social"
+  },
+  {
+   "t": "La cotización a la Seguridad Social: normas comunes del sistema",
+   "b": "Temario específico Seguridad Social"
+  },
+  {
+   "t": "La gestión recaudatoria: concepto, competencia y objeto",
+   "b": "Temario específico Seguridad Social"
+  },
+  {
+   "t": "La recaudación en vía ejecutiva",
+   "b": "Temario específico Seguridad Social"
+  },
+  {
+   "t": "Acción protectora",
+   "b": "Temario específico Seguridad Social"
+  },
+  {
+   "t": "Incapacidad temporal: concepto y causas que motivan esta situación",
+   "b": "Temario específico Seguridad Social"
+  },
+  {
+   "t": "Nacimiento y cuidado de menor",
+   "b": "Temario específico Seguridad Social"
+  },
+  {
+   "t": "Jubilación en la modalidad contributiva: concepto",
+   "b": "Temario específico Seguridad Social"
+  },
+  {
+   "t": "La protección por muerte y supervivencia",
+   "b": "Temario específico Seguridad Social"
+  },
+  {
+   "t": "Prestaciones no contributivas y asistenciales",
+   "b": "Temario específico Seguridad Social"
+  },
+  {
+   "t": "Recursos generales del sistema de la Seguridad Social",
+   "b": "Temario específico Seguridad Social"
+  }
+ ]
+}
 ];

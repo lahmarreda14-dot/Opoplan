@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="maximum-scale=1, width=device-width, initial-scale=1, viewport-fit=cover">
 <title>OpoPlan · Organiza tu oposición</title>
 <meta name="description" content="Planificador gratis para opositores: cuenta atrás, temario, temporizador de estudio, repasos y calculadora de nota. Sin registro.">
 <meta name="theme-color" content="#0a0b10">
@@ -235,6 +235,24 @@
     .anillo { width:88px; height:88px; }
     .pomo .tiempo { font-size:3.2rem; }
   }
+
+.codigo input{min-width:0} /* anti-zoom iOS */
+input,select,textarea{font-size:16px !important}
+
+.inicio{display:grid;gap:10px;margin-bottom:16px;border-color:var(--acc)}
+.inicio[hidden]{display:none}
+.inicio h2{margin:0}
+.inicio p{margin:0;color:var(--muted);font-size:.92rem}
+.inicio .ops{display:grid;gap:8px}
+.inicio .ops button{font:inherit;font-weight:700;color:inherit;text-align:left;padding:14px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.06);cursor:pointer}
+.inicio a{color:var(--muted);font-size:.86rem;text-align:center}
+
+.nudge-pro{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:40;max-width:520px;margin:0 auto;display:flex;align-items:center;gap:10px;padding:11px 12px;border-radius:16px;border:1px solid rgba(233,196,106,.7);background:#1b1608;color:#fff6dc;box-shadow:0 10px 30px rgba(0,0,0,.45);font:inherit;transform:translateY(140%);transition:transform .35s ease}
+.nudge-pro.ver{transform:none}
+.nudge-pro span{flex:1;min-width:0;font-weight:700;font-size:.84rem;line-height:1.3}
+.nudge-pro small{display:block;font-weight:500;opacity:.8;margin-top:2px}
+.nudge-pro b{flex:0 0 auto;background:#e9c46a;color:#221a05;border-radius:99px;padding:8px 12px;font-size:.8rem;white-space:nowrap;cursor:pointer;border:0}
+.nudge-pro i{flex:0 0 auto;font-style:normal;opacity:.7;font-size:1.2rem;line-height:1;padding:4px 6px;cursor:pointer;background:none;border:0;color:inherit}
 </style>
 </head>
 <body>
@@ -272,6 +290,13 @@
       <button class="chip-plan" id="planBadge" type="button">Básico</button>
     </div>
   </header>
+
+  <section class="panel inicio" id="inicio" hidden>
+    <h2>¿Qué opositas?</h2>
+    <p>Toca una y verás los días que te quedan. Sin registro.</p>
+    <div class="ops"><button type="button" data-inicio="Policía Nacional">👮 Policía Nacional</button><button type="button" data-inicio="Guardia Civil">🟢 Guardia Civil</button><button type="button" data-inicio="Bombero">🚒 Bombero</button><button type="button" data-inicio="Auxiliar Administrativo">🗂️ Auxiliar Administrativo</button><button type="button" data-inicio="">✏️ Otra oposición</button></div>
+    <a href="https://appsgratis-ia.pages.dev/test">¿Prefieres probarte antes? Test de 5 preguntas ›</a>
+  </section>
 
   <section class="hero">
     <div class="panel">
@@ -353,7 +378,7 @@
       <div class="panel upsell" id="upsell">
         <div class="tit"><h3><svg class="ic"><use href="#i-zap"/></svg>Versión Pro</h3><span class="tag pro">PRO</span></div>
         <ul class="lista-check">
-          <li><svg class="ic"><use href="#i-check"/></svg>Temarios oficiales ya cargados (Policía Nacional, Guardia Civil, Estado…) · añadimos más oposiciones poco a poco</li><li><svg class="ic"><use href="#i-check"/></svg>Temario sin límite de temas</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>Temarios oficiales ya cargados (Policía Nacional, Guardia Civil, Estado, Justicia…) · añadimos más oposiciones poco a poco</li><li><svg class="ic"><use href="#i-check"/></svg>Temario sin límite de temas</li>
           <li><svg class="ic"><use href="#i-check"/></svg>Repasos espaciados automáticos</li>
           <li><svg class="ic"><use href="#i-check"/></svg>Estadísticas de 12 semanas</li>
           <li><svg class="ic"><use href="#i-check"/></svg>Exportar tu progreso a Excel</li>
@@ -417,7 +442,7 @@
       </div>
       <div class="plan pro">
         <div class="top"><h4><svg class="ic" style="color:var(--acc)"><use href="#i-zap"/></svg>Pro</h4><div class="precio">4,99 € <small>pago único</small><span class="lanz">Lanzamiento hasta el 31 dic. · <span style="white-space:nowrap">luego 7,99 €</span></span></div></div>
-        <ul><li><svg class="ic"><use href="#i-check"/></svg>Todo lo del Básico</li><li><svg class="ic"><use href="#i-check"/></svg>Temarios oficiales: Policía Nacional, Guardia Civil, Auxiliar, Administrativo, Gestión e Informática del Estado · añadimos más cada semana</li><li><svg class="ic"><use href="#i-check"/></svg>Temas ilimitados</li><li><svg class="ic"><use href="#i-check"/></svg>Repasos espaciados automáticos</li><li><svg class="ic"><use href="#i-check"/></svg>Estadísticas de 12 semanas</li><li><svg class="ic"><use href="#i-check"/></svg>Exportar a Excel</li></ul>
+        <ul><li><svg class="ic"><use href="#i-check"/></svg>Todo lo del Básico</li><li><svg class="ic"><use href="#i-check"/></svg>Temarios oficiales: Policía Nacional, Guardia Civil, Auxiliar, Administrativo, Gestión e Informática del Estado, Justicia, Seguridad Social, Agentes de Hacienda e Instituciones Penitenciarias · añadimos más cada semana</li><li><svg class="ic"><use href="#i-check"/></svg>Temas ilimitados</li><li><svg class="ic"><use href="#i-check"/></svg>Repasos espaciados automáticos</li><li><svg class="ic"><use href="#i-check"/></svg>Estadísticas de 12 semanas</li><li><svg class="ic"><use href="#i-check"/></svg>Exportar a Excel</li></ul>
         <a class="btn full" id="comprarPro" href="#" target="_blank" rel="noopener">Conseguir Pro</a>
         <div class="actual" data-actual="pro" style="display:none">Tu plan actual</div>
       </div>
@@ -505,14 +530,14 @@ function planSemanal() {
   let dEst = 0; for (let k = 0; k < disp; k++) if (diaSem(suma(h, k)) !== 6) dEst++;
   dEst = Math.max(1, dEst); const porDia = Math.max(1, Math.ceil(pend.length / dEst));
   const filas = []; let p = 0, fin = h;
-  for (let k = 0; k < 60 && p < pend.length; k++) { const f = suma(h, k); if (diaSem(f) === 6) continue; const grupo = pend.slice(p, p + porDia); p += porDia; fin = f; if (k < 7) filas.push({ f, grupo }); }
+  for (let k = 0; k < 800 && p < pend.length; k++) { const f = suma(h, k); if (diaSem(f) === 6) continue; const grupo = pend.slice(p, p + porDia); p += porDia; fin = f; if (k < 7) filas.push({ f, grupo }); }
   for (let k = 0; filas.length < 7 && k < 7; k++) { const f = suma(h, k); if (!filas.find(x => x.f === f)) filas.push({ f, grupo: [] }); }
   filas.sort((a, b) => a.f.localeCompare(b.f));
   return { filas: filas.slice(0, 7), porDia, fin, pend: pend.length };
 }
 
 // ===================== Pintar =====================
-function pintar() { pintarPlan(); pintarHero(); pintarTemario(); pintarRepasos(); pintarPlanSemana(); pintarEstad(); pintarCalc(); pintarSim(); pintarPomoUI(); }
+function pintar() { $('inicio').hidden = configurada(); document.querySelector('.hero').style.display = configurada() ? '' : 'none'; pintarPlan(); pintarHero(); pintarTemario(); pintarRepasos(); pintarPlanSemana(); pintarEstad(); pintarCalc(); pintarSim(); pintarPomoUI(); }
 function candado(card, texto, nivel, detalle) {
   let c = card.querySelector(':scope > .candado'); if (!c) { c = document.createElement('div'); c.className = 'candado'; card.append(c); }
   c.innerHTML = `${ic('lock')}<b>${texto}</b>${detalle ? `<span>${detalle}</span>` : ''}<button class="btn peq" type="button" style="justify-self:center">Desbloquear con ${nivel}</button>`;
@@ -533,7 +558,7 @@ function pintarHero() {
   $('opoNombre').textContent = datos.oposicion || 'Tu oposición';
   const d = diasRestantes(), tot = datos.temas.length, est = estudiados(), pct = tot ? Math.round(est / tot * 100) : 0, pend = tot - est;
   $('dN').textContent = configurada() ? num(d) : '—';
-  $('dSub').textContent = configurada() ? `para el examen · ${fmt(datos.fecha)}` : 'Configura tu oposición';
+  $('dSub').textContent = configurada() ? (datos.fechaAprox ? `fecha de ejemplo (${fmt(datos.fecha)}): pon la tuya con el lápiz` : `para el examen · ${fmt(datos.fecha)}`) : 'Configura tu oposición';
   $('aroVal').style.strokeDashoffset = 263.9 * (1 - pct / 100); $('aroTxt').innerHTML = pct + '<small>%</small>';
   $('kEst').textContent = est; $('kPend').textContent = pend;
   $('kRitmo').textContent = configurada() && d > 0 ? num(pend / Math.max(1, d / 7), 1) : '—';
@@ -651,7 +676,7 @@ $('aOficial').onchange = () => {
 $('aGuardar').onclick = () => {
   const f = $('aFecha').value, O = $('aOficial').value ? TEMARIOS.find(x => x.id === $('aOficial').value) : null, n = O ? O.temas.length : Math.min(200, Math.max(1, Math.round(+$('aTemas').value || 0)));
   if (!f || !n) { toast('Pon la fecha y el número de temas'); return; }
-  datos.oposicion = $('aNom').value.trim(); datos.fecha = f; datos.horas = Math.min(12, Math.max(.5, +$('aHoras').value || 3));
+  datos.oposicion = $('aNom').value.trim(); datos.fecha = f; datos.fechaAprox = false; datos.horas = Math.min(12, Math.max(.5, +$('aHoras').value || 3));
   if (O) {
     const mismo = datos.oficial === O.id && datos.temas.length === n;
     datos.temas = O.temas.map((x, i) => Object.assign({ nombre: x.t, b: x.b, est: false, rep: 0, ult: '' }, mismo ? { est: datos.temas[i].est, rep: datos.temas[i].rep, ult: datos.temas[i].ult } : {}));
@@ -698,7 +723,7 @@ TEMARIOS.forEach(o => {
   b.onclick = () => { registrarVisita('opo-aviso-' + o.id, true); abrirPlanes(`${o.nombre} (${o.temas.length} temas)`, o); };
   $('chipsOpo').append(b);
 });
-if (hoyStr() > '2026-12-31') $('lanzAviso').remove();
+if (hoyStr() > '2026-12-31') { $('lanzAviso').remove(); document.querySelectorAll('.lanz').forEach(e => e.remove()); }
 $('comprarPro').onclick = () => registrarVisita('opo-clic-pro', true);
 $('comprarPlus').onclick = () => registrarVisita('opo-clic-plus', true);
 async function huella(t) { const b = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(t)); return [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join(''); }
@@ -739,7 +764,34 @@ $('instalar').onclick = async () => {
 registrarVisita(yaInstalada ? 'opo-app-abierta' : 'opo-web-visita');
 
 pintar();
-setTimeout(() => { if (!configurada()) abrirAjustes(); }, 600);
+document.querySelectorAll('[data-inicio]').forEach(b => b.onclick = () => {
+  const nombre = b.dataset.inicio;
+  if (!nombre) { abrirAjustes(); return; }
+  datos.oposicion = nombre; datos.fecha = suma(hoyStr(), 180); datos.fechaAprox = true;
+  if (!datos.temas.length) datos.temas = Array.from({ length: 40 }, () => ({ nombre: '', est: false, rep: 0, ult: '' }));
+  guardar(); pintar(); window.scrollTo(0, 0);
+  toast('Listo. Pon tu fecha y temas con el lápiz');
+  registrarVisita('opo-inicio-rapido', true); registrarVisita('opo-configurada', true);
+});
+
+// ---- Aviso suave "Ver Pro" (una vez al día, solo a quien ya ha usado la app) ----
+(function () { try {
+  const K = 'nudgePro_opoplan', hoy = new Date().toISOString().slice(0, 10);
+  let s = JSON.parse(localStorage.getItem(K) || '{}');
+  if (s.dia !== hoy) { s.dias = (s.dias || 0) + 1; s.dia = hoy; s.visto = false; localStorage.setItem(K, JSON.stringify(s)); }
+  const guardar = () => localStorage.setItem(K, JSON.stringify(s));
+  if (esPro() || s.visto || (s.oculto && Date.now() - s.oculto < 3 * 864e5)) return;
+  setTimeout(() => {
+    if (esPro() || document.querySelector('.modal.ver, .overlay.ver, #planes.ver') || document.getElementById('nudgePro')) return;
+    const d = document.createElement('div'); d.className = 'nudge-pro'; d.id = 'nudgePro'; d.setAttribute('role', 'complementary');
+    d.innerHTML = '<span>📚 ¿Te está sirviendo?<small>Con Pro: temarios oficiales del BOE y repasos · desde 4,99 €, pago único</small></span><b type="button">Ver Pro</b><i role="button" aria-label="Cerrar">×</i>';
+    document.body.appendChild(d); requestAnimationFrame(() => d.classList.add('ver'));
+    s.visto = true; guardar(); registrarVisita('opo-nudge-vista', true);
+    const quitar = () => { d.classList.remove('ver'); setTimeout(() => d.remove(), 400); };
+    d.querySelector('b').onclick = () => { registrarVisita('opo-nudge-clic', true); quitar(); abrirPlanes('nudge'); };
+    d.querySelector('i').onclick = () => { s.oculto = Date.now(); guardar(); quitar(); };
+  }, (s.dias || 1) >= 2 ? 15000 : 75000);
+} catch (e) {} })();
 </script>
 </body>
 </html>
